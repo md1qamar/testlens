@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-339933.svg)](https://nodejs.org/)
 [![Agent Skills Standard](https://img.shields.io/badge/Agent_Skills-SKILL.md-black.svg)](./SKILL.md)
-[![SARIF 2.1.0](https://img.shields.io/badge/SARIF-2.1.0-38bdf8.svg)](#output-formats--ci-integration)
+[![SARIF 2.1.0](https://img.shields.io/badge/SARIF-2.1.0-38bdf8.svg)](./docs/ci-integration.md)
 [![Zero Paid APIs](https://img.shields.io/badge/paid_APIs-0-34d399.svg)](#architecture)
 
 ---
@@ -160,6 +160,8 @@ Verdicts:
 node dist/cli.js gate . --fail-on high --min-score 80 --format sarif --out .testlens/report.sarif
 node dist/cli.js gate . --mutate --target src/core.ts --min-mutation-score 75
 ```
+
+See the [GitHub Actions examples](./docs/ci-integration.md) for a PR summary, SARIF upload, and a combined audit and mutation gate.
 
 ---
 
